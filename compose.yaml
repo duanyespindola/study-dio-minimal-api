@@ -9,7 +9,7 @@ services:
       MYSQL_ROOT_PASSWORD: abcd1234
       MYSQL_DATABASE: minimal_db
     ports:
-      - 3360:3360
+      - 3306:3306
     volumes:
       - ./infra/database-data:/var/lib/mysql
     
