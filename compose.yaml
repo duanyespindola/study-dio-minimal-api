@@ -11,4 +11,5 @@ services:
     ports:
       - 3360:3360
     volumes:
-      - ./database-data:/var/lib/mysqll
+      - ./infra/database-data:/var/lib/mysql
+    
