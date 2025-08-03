@@ -7,7 +7,7 @@ builder.Services.AddDbContext<DatabaseContext>(options=>
 {
     string connectionString = builder.Configuration.GetConnectionString("mysql")
                     ?? throw new InvalidOperationException("Connection string 'mysql' not found in configuration.");
-    options.UseMySql(ServerVersion.AutoDetect(connectionString));
+    options.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString));
 });
 
 var app = builder.Build();
