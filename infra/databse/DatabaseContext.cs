@@ -22,7 +22,7 @@ public class DatabaseContext : DbContext
         string connectionString = _config.GetConnectionString("mysql")
                     ?? throw new InvalidOperationException("Connection string 'mysql' not found in configuration.");
 
-        optionsBuilder.UseMySql(ServerVersion.AutoDetect(connectionString));
+        optionsBuilder.UseMySql(connectionString, ServerVersion.AutoDetect(connectionString));
         
     }
 }
